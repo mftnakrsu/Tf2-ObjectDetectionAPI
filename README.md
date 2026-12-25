@@ -1,3 +1,9 @@
+> [!WARNING]
+> Bu rehber 2021'de TensorFlow 2.3 ve Python 3.7/3.8 için yazıldı.
+> TensorFlow Object Detection API artık bağımlılıklarının yeni sürümleriyle uyumlu tutulmuyor (kaynak: [kütüphanenin README'sindeki "Deprecation" bölümü](https://github.com/tensorflow/models/blob/master/research/object_detection/README.md#deprecation)).
+> Bu yüzden buradaki adımlar güncel bir ortamda hata verebilir.
+> Aktif olarak bakımı yapılan bir alternatif arıyorsanız aynı bölümde önerilen [TF-Vision](https://github.com/tensorflow/models/tree/master/official/vision) veya [scenic](https://github.com/google-research/scenic) projelerine bakabilirsiniz.
+
 # Tensorflow 2 Object Detection API
 
     Bu tutorial, TensorFlow 2.x'in kararlı sürümü olan TensorFlow 2.3'ye yöneliktir.
